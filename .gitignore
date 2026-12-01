@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.Trash-0/
+
+# Data volumineuses
+data/raw/*
+data/processed/*
+
+# Logs et fichiers temporaires
+logs/
+*.log
+
+# System
+Thumbs.db
+.DS_Store
+.env
